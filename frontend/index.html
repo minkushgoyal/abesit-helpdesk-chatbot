@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ABESIT AI Helpdesk</title>
+
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="chat-container">
+
+    <!-- ================= SIDEBAR ================= -->
+    <div class="sidebar">
+        <div class="sidebar-header">
+            <i class="fas fa-robot"></i>
+            <h2>ABESIT Assistant</h2>
+        </div>
+
+        <div class="info-list">
+            <div class="info-item"><i class="fas fa-university"></i> AKTU Code: 290</div>
+            <div class="info-item"><i class="fas fa-map-marker-alt"></i> NH-09, Ghaziabad</div>
+            <div class="info-item"><i class="fas fa-phone"></i> +91 8448583370</div>
+        </div>
+
+        <div class="sidebar-footer">
+            <p>Try asking:</p>
+
+            <div class="quick-actions">
+                <button class="quick-btn">Admissions</button>
+                <button class="quick-btn">Fees</button>
+                <button class="quick-btn">Hostel</button>
+                <button class="quick-btn">Placements</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= MAIN CHAT ================= -->
+    <div class="main-chat">
+        <div id="chat-window">
+            <div class="message bot-msg">
+                Welcome to the ABESIT Helpdesk! How can I assist you today?
+            </div>
+        </div>
+
+        <div class="input-area">
+            <input type="text" id="user-input" placeholder="Type your query here..." autocomplete="off">
+            <button id="send-btn">
+                <i class="fas fa-paper-plane"></i>
+            </button>
+        </div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
